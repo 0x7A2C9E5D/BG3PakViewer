@@ -90,7 +90,6 @@ public sealed partial class App : IAsyncDisposable
     private void ConfigureServices()
     {
         _services = new ServiceCollection()
-            .AddSingleton<ICultureMatcher, CultureMatcher>()
             .AddSingleton<ICultureResolver, CultureResolver>()
             .AddSingleton<ILogAccessService, LogAccessService>()
             .AddSingleton<ISettingsPersistenceService, SettingsPersistenceService>()
@@ -261,13 +260,13 @@ public sealed partial class App : IAsyncDisposable
         try
         {
             return string.IsNullOrWhiteSpace(language)
-                ? Ioc.Default.GetRequiredService<ICultureResolver>().ResolveSupportedCulture()
+                ? Ioc.Default.GetRequiredService<ICultureResolver>().ResolveCurrentCulture()
                 : CultureInfo.GetCultureInfo(language);
         }
         catch (CultureNotFoundException ex)
         {
             Log.Warning(ex, "Configured language {Language} is unknown; falling back", language);
-            return Ioc.Default.GetRequiredService<ICultureResolver>().ResolveSupportedCulture();
+            return Ioc.Default.GetRequiredService<ICultureResolver>().ResolveCurrentCulture();
         }
     }
 
