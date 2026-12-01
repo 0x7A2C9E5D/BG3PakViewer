@@ -45,7 +45,7 @@ internal partial class AppSettings : ObservableObject, IAppSettings
     ///     Nexus mod url
     /// </summary>
     [JsonIgnore]
-    public string NexusModUrl => "https://www.nexusmods.com/baldursgate3/mods/22713";
+    public string NexusModsUrl => "https://www.nexusmods.com/baldursgate3/mods/22713";
 
     /// <summary>
     ///     Max preview lines

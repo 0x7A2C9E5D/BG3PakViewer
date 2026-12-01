@@ -19,9 +19,9 @@ public interface IAppSettings
     public string Language { get; set; }
 
     /// <summary>
-    ///     Nexusmods url
+    ///     NexusMods url
     /// </summary>
-    public string NexusModUrl { get; }
+    public string NexusModsUrl { get; }
 
     /// <summary>
     ///     Max preview lines
