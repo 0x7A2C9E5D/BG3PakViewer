@@ -9,17 +9,17 @@ namespace BG3PakViewer.Contracts.Settings;
 public interface IAppSettings
 {
     /// <summary>
-    ///     Recent items
+    ///     Gets the collection of recently opened items
     /// </summary>
     public ObservableCollection<IRecentFileEntry> RecentItems { get; }
 
     /// <summary>
-    ///     Language
+    ///     Gets or sets the application language
     /// </summary>
     public string Language { get; set; }
 
     /// <summary>
-    ///     NexusMods url
+    ///     Gets the URL to the NexusMods page for this application
     /// </summary>
     public string NexusModsUrl { get; }
 

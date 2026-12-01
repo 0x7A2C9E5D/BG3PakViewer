@@ -31,18 +31,18 @@ internal partial class AppSettings : ObservableObject, IAppSettings
     }
 
     /// <summary>
-    ///     Language
+    ///     Gets or sets the application language
     /// </summary>
     [ObservableProperty]
     public partial string Language { get; set; } = string.Empty;
 
     /// <summary>
-    ///     Recent items
+    ///     Gets the collection of recently opened items
     /// </summary>
     public ObservableCollection<IRecentFileEntry> RecentItems { get; } = [];
 
     /// <summary>
-    ///     Nexus mod url
+    ///     Gets the URL to the NexusMods page for this application
     /// </summary>
     [JsonIgnore]
     public string NexusModsUrl => "https://www.nexusmods.com/baldursgate3/mods/22713";
