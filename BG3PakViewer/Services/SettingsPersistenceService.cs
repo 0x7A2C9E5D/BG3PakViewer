@@ -4,7 +4,7 @@ using System.Text.Json.Serialization;
 using BG3PakViewer.Contracts;
 using BG3PakViewer.Miscellaneous;
 using BG3PakViewer.Models;
-using BG3PakViewer.Shared.Miscellaneous;
+using BG3PakViewer.Shared.Applications;
 using Serilog;
 
 namespace BG3PakViewer.Services;

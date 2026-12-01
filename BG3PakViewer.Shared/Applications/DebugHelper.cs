@@ -1,4 +1,4 @@
-﻿namespace BG3PakViewer.Shared.Miscellaneous;
+﻿namespace BG3PakViewer.Shared.Applications;
 
 /// <summary>
 ///     DebugHelper

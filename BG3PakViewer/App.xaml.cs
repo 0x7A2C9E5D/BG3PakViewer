@@ -12,7 +12,7 @@ using BG3PakViewer.Models;
 using BG3PakViewer.Services;
 using BG3PakViewer.Services.ExportStrategies;
 using BG3PakViewer.Services.PreviewHandlers;
-using BG3PakViewer.Shared.Miscellaneous;
+using BG3PakViewer.Shared.Applications;
 using BG3PakViewer.ViewModels;
 using BG3PakViewer.Views;
 using BG3PakViewer.VirtualTextures.Catalog;

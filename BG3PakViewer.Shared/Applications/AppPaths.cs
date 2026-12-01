@@ -1,6 +1,6 @@
 ﻿using System.IO;
 
-namespace BG3PakViewer.Shared.Miscellaneous;
+namespace BG3PakViewer.Shared.Applications;
 
 /// <summary>
 ///     AppPaths
