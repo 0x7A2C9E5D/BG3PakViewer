@@ -7,6 +7,8 @@
         <ImplicitUsings>enable</ImplicitUsings>
         <UseWPF>true</UseWPF>
         <Platforms>x64</Platforms>
+        <!-- ZeroQL generates a member that hides an inherited one; the warning is in generated code. -->
+        <NoWarn>$(NoWarn);CS0108</NoWarn>
     </PropertyGroup>
 
     <ItemGroup>
@@ -38,6 +40,7 @@
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
         <PackageReference Include="System.Reactive" Version="7.0.0"/>
+        <PackageReference Include="ZeroQL" Version="8.0.0"/>
     </ItemGroup>
 
     <ItemGroup>
@@ -73,7 +76,6 @@
         <ProjectReference Include="..\BG3PakViewer.IconAtlas\BG3PakViewer.IconAtlas.csproj" />
         <ProjectReference Include="..\BG3PakViewer.Loader\BG3PakViewer.Loader.csproj"/>
         <ProjectReference Include="..\BG3PakViewer.Locales\BG3PakViewer.Locales.csproj"/>
-        <ProjectReference Include="..\BG3PakViewer.NexusIntegration\BG3PakViewer.NexusIntegration.csproj"/>
         <ProjectReference Include="..\BG3PakViewer.Utils\BG3PakViewer.Utils.csproj"/>
         <ProjectReference Include="..\BG3PakViewer.VirtualTextures\BG3PakViewer.VirtualTextures.csproj"/>
     </ItemGroup>

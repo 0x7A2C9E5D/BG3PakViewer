@@ -20,9 +20,6 @@
     <Project Path="BG3PakViewer.Locales/BG3PakViewer.Locales.csproj" Id="4e548688-e0fc-4f52-a091-922e5ec04ee2">
         <Platform Project="x64" />
     </Project>
-    <Project Path="BG3PakViewer.NexusIntegration/BG3PakViewer.NexusIntegration.csproj">
-        <Platform Project="x64" />
-    </Project>
     <Project Path="BG3PakViewer.Shared/BG3PakViewer.Shared.csproj" Id="a0d799f2-5829-481e-bcde-0724351f73f7">
         <Platform Project="x64" />
     </Project>
