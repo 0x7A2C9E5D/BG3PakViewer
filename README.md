@@ -72,14 +72,13 @@ Notes:
 
 | Project | Responsibility |
 |---|---|
-| `BG3PakViewer` | WPF application: startup and dependency injection, main window, preview handlers, export strategies, settings and logging |
+| `BG3PakViewer` | WPF application: startup and dependency injection, main window, preview handlers, export strategies, settings, logging, and Nexus Mods integration (ZeroQL GraphQL client) |
 | `BG3PakViewer.Contracts` | Cross-project interfaces and data models (for example `IPackageService`, `IPreviewHandler`, `IExportService`) |
 | `BG3PakViewer.Controls` | Preview controls, data templates, preview view models, and their export logic |
 | `BG3PakViewer.Dialogs` | Modal dialogs: settings, recent files, log, about, and the virtual texture toolbox |
 | `BG3PakViewer.IconAtlas` | OpenCV-based icon-atlas grid detection and icon slicing |
 | `BG3PakViewer.Loader` | Package loading and asset parsing (images, models, audio, text, and so on) |
 | `BG3PakViewer.Locales` | Localized resource files |
-| `BG3PakViewer.NexusIntegration` | Nexus Mods integration (ZeroQL GraphQL client) |
 | `BG3PakViewer.Shared` | Shared models, behaviors, extension methods, and base view models |
 | `BG3PakViewer.Utils` | File-extension, text-processing, path, and other general-purpose helpers |
 | `BG3PakViewer.VirtualTextures` | Virtual texture (GTS/GTP) indexing, layer extraction, and DDS output |
@@ -94,6 +93,7 @@ Notes:
 - Syncfusion SfGrid (localization grid)
 - iNKORE.UI.WPF.Modern (Fluent-style controls and themes)
 - Serilog (logging)
+- ZeroQL (Nexus Mods GraphQL client generation)
 
 ## Localization
 
