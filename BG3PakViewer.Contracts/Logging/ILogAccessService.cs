@@ -1,6 +1,6 @@
 ﻿using Serilog.Events;
 
-namespace BG3PakViewer.Contracts;
+namespace BG3PakViewer.Contracts.Logging;
 
 /// <summary>
 ///     Log access service

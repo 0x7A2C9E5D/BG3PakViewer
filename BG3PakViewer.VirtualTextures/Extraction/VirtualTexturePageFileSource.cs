@@ -1,4 +1,4 @@
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Packages;
 using LSLib.VirtualTextures;
 
 namespace BG3PakViewer.VirtualTextures.Extraction;

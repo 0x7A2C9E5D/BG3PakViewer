@@ -73,7 +73,7 @@ Notes:
 | Project | Responsibility |
 |---|---|
 | `BG3PakViewer` | WPF application: startup and dependency injection, main window, preview handlers, export strategies, settings, logging, and Nexus Mods integration (ZeroQL GraphQL client) |
-| `BG3PakViewer.Contracts` | Cross-project interfaces and data models (for example `IPackageService`, `IPreviewHandler`, `IExportService`) |
+| `BG3PakViewer.Contracts` | Cross-project interfaces and data models grouped by business area: `Clipboard`, `Logging`, `Packages`, `Preview`, `RecentFiles`, `Settings`, `ShellIntegration` |
 | `BG3PakViewer.Controls` | Preview controls, data templates, preview view models, and their export logic |
 | `BG3PakViewer.Dialogs` | Modal dialogs: settings, recent files, log, about, and the virtual texture toolbox |
 | `BG3PakViewer.IconAtlas` | OpenCV-based icon-atlas grid detection and icon slicing |

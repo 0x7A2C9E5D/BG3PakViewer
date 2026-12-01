@@ -1,7 +1,7 @@
 using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
 using System.Globalization;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Preview;
 using BG3PakViewer.Dialogs.ViewModels.States;
 using BG3PakViewer.Locales;
 using CommunityToolkit.Mvvm.Input;

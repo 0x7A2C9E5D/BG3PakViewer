@@ -1,4 +1,4 @@
-namespace BG3PakViewer.Contracts;
+namespace BG3PakViewer.Contracts.Clipboard;
 
 /// <summary>
 ///     Clipboard service

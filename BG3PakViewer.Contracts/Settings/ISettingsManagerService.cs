@@ -1,6 +1,6 @@
 using System.Globalization;
 
-namespace BG3PakViewer.Contracts;
+namespace BG3PakViewer.Contracts.Settings;
 
 /// <summary>
 ///     Settings manager service

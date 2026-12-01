@@ -1,6 +1,7 @@
 ﻿using System.Collections.ObjectModel;
 using System.Text.Json.Serialization;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.RecentFiles;
+using BG3PakViewer.Contracts.Settings;
 using CommunityToolkit.Mvvm.ComponentModel;
 
 namespace BG3PakViewer.Models;

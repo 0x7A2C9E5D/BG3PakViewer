@@ -1,4 +1,4 @@
-﻿namespace BG3PakViewer.Contracts;
+﻿namespace BG3PakViewer.Contracts.RecentFiles;
 
 /// <summary>
 ///     Recent file entry

@@ -1,6 +1,6 @@
 ﻿using System.Collections.ObjectModel;
 
-namespace BG3PakViewer.Contracts;
+namespace BG3PakViewer.Contracts.RecentFiles;
 
 /// <summary>
 ///     Recent files service

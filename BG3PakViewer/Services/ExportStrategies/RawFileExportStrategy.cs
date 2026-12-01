@@ -1,4 +1,4 @@
-﻿using BG3PakViewer.Contracts;
+﻿using BG3PakViewer.Contracts.Packages;
 using BG3PakViewer.Shared.Models;
 using BG3PakViewer.Utils;
 using HanumanInstitute.MvvmDialogs.FrameworkDialogs;

@@ -1,5 +1,5 @@
 ﻿using System.Collections.ObjectModel;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.RecentFiles;
 using BG3PakViewer.Models;
 using Serilog;
 

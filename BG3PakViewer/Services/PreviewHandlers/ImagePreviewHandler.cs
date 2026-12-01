@@ -1,6 +1,8 @@
 using System.IO;
 using System.Numerics;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Packages;
+using BG3PakViewer.Contracts.Preview;
+using BG3PakViewer.Contracts.Settings;
 using BG3PakViewer.Controls.ViewModels;
 using BG3PakViewer.IconAtlas;
 using BG3PakViewer.Loader;

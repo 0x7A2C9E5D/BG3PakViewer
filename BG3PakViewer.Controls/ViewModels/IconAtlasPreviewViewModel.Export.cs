@@ -1,6 +1,6 @@
 using System.IO;
 using System.Windows.Media.Imaging;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Preview;
 using CommunityToolkit.Mvvm.Input;
 using Serilog;
 

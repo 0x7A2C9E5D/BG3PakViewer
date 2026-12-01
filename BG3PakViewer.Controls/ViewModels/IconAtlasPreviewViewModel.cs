@@ -1,5 +1,6 @@
 using System.ComponentModel;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Preview;
+using BG3PakViewer.Contracts.Settings;
 using BG3PakViewer.Shared.ViewModels;
 using HanumanInstitute.MvvmDialogs;
 

@@ -1,5 +1,5 @@
 using System.Windows;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Clipboard;
 using Serilog;
 
 namespace BG3PakViewer.Services;

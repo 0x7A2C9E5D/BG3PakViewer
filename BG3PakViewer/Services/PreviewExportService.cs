@@ -1,6 +1,6 @@
 using System.IO;
 using System.Runtime.CompilerServices;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Preview;
 using BG3PakViewer.Utils;
 using Serilog;
 

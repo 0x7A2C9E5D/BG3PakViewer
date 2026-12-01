@@ -1,5 +1,11 @@
 using System.Collections.ObjectModel;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Clipboard;
+using BG3PakViewer.Contracts.Logging;
+using BG3PakViewer.Contracts.Packages;
+using BG3PakViewer.Contracts.Preview;
+using BG3PakViewer.Contracts.RecentFiles;
+using BG3PakViewer.Contracts.Settings;
+using BG3PakViewer.Contracts.ShellIntegration;
 using BG3PakViewer.Services;
 using BG3PakViewer.Shared.Models;
 using BG3PakViewer.Shared.ViewModels;

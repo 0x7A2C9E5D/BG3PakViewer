@@ -1,4 +1,4 @@
-﻿using BG3PakViewer.Contracts;
+﻿using BG3PakViewer.Contracts.Packages;
 using BG3PakViewer.Controls.ViewModels;
 using BG3PakViewer.Loader;
 using BG3PakViewer.Locales;

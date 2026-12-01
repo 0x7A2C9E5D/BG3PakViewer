@@ -1,7 +1,7 @@
 using System.IO;
 using System.Text.Json;
 using System.Text.Json.Serialization;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.RecentFiles;
 using BG3PakViewer.Services.JsonConverters;
 using BG3PakViewer.Models;
 using BG3PakViewer.Shared.Applications;

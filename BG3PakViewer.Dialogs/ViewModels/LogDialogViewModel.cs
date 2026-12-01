@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using System.Windows;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Logging;
+using BG3PakViewer.Contracts.ShellIntegration;
 using BG3PakViewer.Dialogs.Models;
 using BG3PakViewer.Shared.Applications;
 using BG3PakViewer.Shared.ViewModels;

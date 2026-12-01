@@ -1,4 +1,4 @@
-﻿using BG3PakViewer.Contracts;
+﻿using BG3PakViewer.Contracts.Logging;
 using Serilog.Events;
 
 namespace BG3PakViewer.Services;

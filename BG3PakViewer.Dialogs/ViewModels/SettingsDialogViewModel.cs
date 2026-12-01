@@ -1,5 +1,5 @@
 ﻿using System.Globalization;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Settings;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using HanumanInstitute.MvvmDialogs;

@@ -1,6 +1,6 @@
 ﻿using System.Globalization;
 using System.Runtime.InteropServices;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Settings;
 using BG3PakViewer.Locales;
 using BG3PakViewer.Shared.Applications;
 using Serilog;

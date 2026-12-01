@@ -1,6 +1,7 @@
 ﻿using System.Collections.ObjectModel;
+using BG3PakViewer.Contracts.RecentFiles;
 
-namespace BG3PakViewer.Contracts;
+namespace BG3PakViewer.Contracts.Settings;
 
 /// <summary>
 ///     App settings

@@ -1,4 +1,4 @@
-﻿using BG3PakViewer.Contracts;
+﻿using BG3PakViewer.Contracts.RecentFiles;
 using CommunityToolkit.Mvvm.ComponentModel;
 
 namespace BG3PakViewer.Models;

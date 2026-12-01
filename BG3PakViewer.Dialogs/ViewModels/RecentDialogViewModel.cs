@@ -1,6 +1,6 @@
 ﻿using System.Collections.ObjectModel;
 using System.IO;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.RecentFiles;
 using BG3PakViewer.Locales;
 using BG3PakViewer.Shared.Messaging;
 using BG3PakViewer.Shared.Extensions;

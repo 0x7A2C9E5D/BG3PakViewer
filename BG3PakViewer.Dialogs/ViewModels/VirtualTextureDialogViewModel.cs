@@ -1,5 +1,7 @@
 using System.Collections.ObjectModel;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Clipboard;
+using BG3PakViewer.Contracts.Preview;
+using BG3PakViewer.Contracts.Settings;
 using BG3PakViewer.Shared.ViewModels;
 using BG3PakViewer.VirtualTextures.Catalog;
 using BG3PakViewer.VirtualTextures.Extraction;

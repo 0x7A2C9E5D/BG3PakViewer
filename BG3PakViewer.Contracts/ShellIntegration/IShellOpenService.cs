@@ -1,4 +1,4 @@
-﻿namespace BG3PakViewer.Contracts;
+﻿namespace BG3PakViewer.Contracts.ShellIntegration;
 
 /// <summary>
 ///     Shell open service

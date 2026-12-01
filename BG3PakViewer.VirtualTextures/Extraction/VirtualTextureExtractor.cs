@@ -1,4 +1,4 @@
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Packages;
 using BG3PakViewer.VirtualTextures.Models;
 using BG3PakViewer.VirtualTextures.TileSets;
 using LSLib.VirtualTextures;

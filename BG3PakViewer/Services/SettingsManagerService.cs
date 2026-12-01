@@ -1,7 +1,7 @@
 using System.ComponentModel;
 using System.Globalization;
 using System.Windows;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.Settings;
 using BG3PakViewer.Locales;
 using Serilog;
 

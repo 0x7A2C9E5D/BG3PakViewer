@@ -1,5 +1,5 @@
 ﻿using System.Diagnostics;
-using BG3PakViewer.Contracts;
+using BG3PakViewer.Contracts.ShellIntegration;
 using Serilog;
 
 namespace BG3PakViewer.Services;
