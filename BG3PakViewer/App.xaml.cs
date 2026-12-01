@@ -244,9 +244,11 @@ public sealed partial class App : IAsyncDisposable
         // A settings file can hold no language at all or one this build does not know (hand edit, or a
         // culture that disappeared with an OS update). Resolving it blindly used to throw here, which is
         // the startup path: the process then ended up without a window. Fall back to a supported culture
-        // and store the effective name back, so the same broken value is not resolved again next time.
-        var cultureInfo = ResolveConfiguredCulture(appSettings.Language);
-        appSettings.Language = cultureInfo.Name;
+        // and store the effective name back when it differs, so the same broken value is not resolved again.
+        var cultureInfo = ResolveConfiguredCulture(appSettings.Language) ??
+                          Ioc.Default.GetRequiredService<ICultureResolver>().ResolveCurrentCulture();
+        if (appSettings.Language != cultureInfo.Name)
+            appSettings.Language = cultureInfo.Name;
         I18NExtension.Culture = cultureInfo;
     }
 
@@ -254,19 +256,20 @@ public sealed partial class App : IAsyncDisposable
     ///     Resolves the culture for the language name stored in the settings
     /// </summary>
     /// <param name="language">The language name stored in the settings</param>
-    /// <returns>The culture of that name, or the best supported culture when it is empty or unknown</returns>
-    private static CultureInfo ResolveConfiguredCulture(string? language)
+    /// <returns>The culture, or <c>null</c> when the name is empty, null or unknown</returns>
+    private static CultureInfo? ResolveConfiguredCulture(string? language)
     {
+        if (string.IsNullOrWhiteSpace(language))
+            return null;
+
         try
         {
-            return string.IsNullOrWhiteSpace(language)
-                ? Ioc.Default.GetRequiredService<ICultureResolver>().ResolveCurrentCulture()
-                : CultureInfo.GetCultureInfo(language);
+            return CultureInfo.GetCultureInfo(language);
         }
         catch (CultureNotFoundException ex)
         {
             Log.Warning(ex, "Configured language {Language} is unknown; falling back", language);
-            return Ioc.Default.GetRequiredService<ICultureResolver>().ResolveCurrentCulture();
+            return null;
         }
     }
 
