@@ -1,7 +1,7 @@
 ﻿using System.Text.Json;
 using System.Text.Json.Serialization;
 
-namespace BG3PakViewer.Miscellaneous;
+namespace BG3PakViewer.Services.JsonConverters;
 
 /// <summary>
 ///     InterfaceJsonConverter
