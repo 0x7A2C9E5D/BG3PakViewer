@@ -14,7 +14,7 @@
         <PackageReference Include="SixLabors.ImageSharp" Version="4.1.4" />
         <!-- LSLib is built against System.IO.Hashing 9.0.0.2, while ImageSharp pulls in 8.0.0; without
              this pin the build resolves the older one and warns (MSB3277) about the conflict. -->
-        <PackageReference Include="System.IO.Hashing" Version="11.0.0"/>
+        <PackageReference Include="System.IO.Hashing" Version="11.0.1" />
         <PackageReference Include="SonarAnalyzer.CSharp" Version="10.38.0.16364">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
