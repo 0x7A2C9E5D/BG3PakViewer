@@ -17,14 +17,6 @@ public interface ICultureResolver
     ///     Resolves the most appropriate supported culture based on the system's UI culture.
     /// </summary>
     CultureInfo ResolveCurrentCulture();
-
-    /// <summary>
-    ///     Matches a target culture with available cultures, falling back through parent cultures.
-    /// </summary>
-    /// <param name="targetCulture">The culture to match.</param>
-    /// <param name="availableCultures">The cultures to match against.</param>
-    /// <returns>The best matching culture, or <c>null</c> when none match.</returns>
-    CultureInfo? Match(CultureInfo targetCulture, IReadOnlyList<CultureInfo> availableCultures);
 }
 
 /// <summary>
@@ -80,7 +72,7 @@ public class CultureResolver : ICultureResolver
     /// <summary>
     ///     Matches a target culture with available cultures, falling back through parent cultures.
     /// </summary>
-    public CultureInfo? Match(CultureInfo targetCulture, IReadOnlyList<CultureInfo> availableCultures)
+    private static CultureInfo? Match(CultureInfo targetCulture, IReadOnlyList<CultureInfo> availableCultures)
     {
         var parentName = targetCulture.Parent.Name;
 
