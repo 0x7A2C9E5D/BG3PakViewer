@@ -1,4 +1,3 @@
-using System.IO;
 using Serilog;
 using Ww2Ogg.Core;
 

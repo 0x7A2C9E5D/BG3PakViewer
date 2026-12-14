@@ -1,4 +1,3 @@
-using System.IO;
 using BCnEncoder.Encoder;
 using BCnEncoder.ImageSharp;
 using BCnEncoder.Shared;

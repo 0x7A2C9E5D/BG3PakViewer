@@ -126,7 +126,8 @@ internal sealed class VirtualTextureLayerTranscoder(
     ///     caller does not want progress.
     /// </returns>
     [SuppressMessage("Performance", "CA1859:Use concrete types when possible for improved performance",
-        Justification = "'Progress<T>' implements 'IProgress<T>.Report' explicitly, so the caller needs the interface.")]
+        Justification =
+            "'Progress<T>' implements 'IProgress<T>.Report' explicitly, so the caller needs the interface.")]
     private static IProgress<(int Done, int Total)>? CreateProgress(IProgress<double>? progress)
     {
         if (progress is null) return null;

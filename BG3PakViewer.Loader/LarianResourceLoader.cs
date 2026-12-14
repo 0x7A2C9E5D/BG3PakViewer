@@ -1,4 +1,3 @@
-using System.IO;
 using LSLib.LS;
 using LSLib.LS.Enums;
 using Serilog;

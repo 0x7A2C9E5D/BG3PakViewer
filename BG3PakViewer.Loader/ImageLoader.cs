@@ -1,4 +1,3 @@
-using System.IO;
 using BG3PakViewer.Utils;
 using SixLabors.ImageSharp;
 

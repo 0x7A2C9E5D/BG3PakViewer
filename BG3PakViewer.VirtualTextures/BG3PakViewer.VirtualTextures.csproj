@@ -9,7 +9,7 @@
 
     <ItemGroup>
         <PackageReference Include="BCnEncoder.Net" Version="2.3.0"/>
-        <PackageReference Include="Serilog" Version="4.4.2" />
+        <PackageReference Include="Serilog" Version="4.4.2"/>
         <PackageReference Include="SonarAnalyzer.CSharp" Version="10.38.0.16364">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>

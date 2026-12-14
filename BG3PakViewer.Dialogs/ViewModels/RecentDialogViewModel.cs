@@ -2,8 +2,8 @@
 using System.IO;
 using BG3PakViewer.Contracts.RecentFiles;
 using BG3PakViewer.Locales;
-using BG3PakViewer.Shared.Messaging;
 using BG3PakViewer.Shared.Extensions;
+using BG3PakViewer.Shared.Messaging;
 using BG3PakViewer.Shared.ViewModels;
 using CommunityToolkit.Mvvm.Input;
 using CommunityToolkit.Mvvm.Messaging;
