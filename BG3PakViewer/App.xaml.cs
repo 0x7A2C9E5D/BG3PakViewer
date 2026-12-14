@@ -1,7 +1,6 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Globalization;
 using System.IO;
-using System.Reactive;
 using System.Reflection;
 using System.Windows;
 using BG3PakViewer.Contracts.Clipboard;
@@ -30,7 +29,6 @@ using HanumanInstitute.MvvmDialogs;
 using HanumanInstitute.MvvmDialogs.Wpf;
 using Microsoft.Extensions.DependencyInjection;
 using Serilog;
-using Serilog.Events;
 using Syncfusion.Licensing;
 using MessageBox = iNKORE.UI.WPF.Modern.Controls.MessageBox;
 
@@ -226,8 +224,7 @@ public sealed partial class App : IAsyncDisposable
                 Path.Combine(AppPaths.LogDirectory, "log.txt"),
                 rollingInterval: RollingInterval.Day,
                 formatProvider: CultureInfo.InvariantCulture)
-            .WriteTo.Sink(new ObserverLogEventSink(
-                new AnonymousObserver<LogEvent>(Ioc.Default.GetRequiredService<ILogAccessService>().Add)))
+            .WriteTo.Sink(new DelegateLogEventSink(Ioc.Default.GetRequiredService<ILogAccessService>().Add))
             .CreateLogger();
     }
 
