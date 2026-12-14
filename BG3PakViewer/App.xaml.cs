@@ -14,6 +14,7 @@ using BG3PakViewer.Contracts.ShellIntegration;
 using BG3PakViewer.Dialogs.ViewModels;
 using BG3PakViewer.Dialogs.Views;
 using BG3PakViewer.Locales;
+using BG3PakViewer.Logging;
 using BG3PakViewer.Models;
 using BG3PakViewer.Services;
 using BG3PakViewer.Services.ExportStrategies;
@@ -42,11 +43,10 @@ public sealed partial class App : IAsyncDisposable
 {
     private bool _disposedValue;
     private bool _initialized;
-    private ObserverBase<LogEvent>? _logObserver;
     private ServiceProvider? _services;
 
     /// <summary>
-    ///     Saves the settings, then releases the container and the log observer.
+    ///     Saves the settings, then releases the container and the log sink.
     /// </summary>
     /// <remarks>
     ///     The container owns async-only singletons (the virtual texture extractor, the package service
@@ -59,7 +59,6 @@ public sealed partial class App : IAsyncDisposable
         if (_disposedValue) return;
         SaveSettings();
         await DisposeServicesAsync();
-        DisposeLogObserver();
         _disposedValue = true;
     }
 
@@ -80,14 +79,6 @@ public sealed partial class App : IAsyncDisposable
     {
         if (_services is null) return;
         await _services.DisposeAsync();
-    }
-
-    /// <summary>
-    ///     Releases the observer that feeds the in-app log view.
-    /// </summary>
-    private void DisposeLogObserver()
-    {
-        _logObserver?.Dispose();
     }
 
     /// <summary>
@@ -222,7 +213,7 @@ public sealed partial class App : IAsyncDisposable
     /// <summary>
     ///     Initialize logging
     /// </summary>
-    private void InitializeLogging()
+    private static void InitializeLogging()
     {
         // The early logger writes to the same file, and a file sink keeps its log file open for
         // itself: the sink of the pipeline below cannot open it and silently writes nothing, so
@@ -230,14 +221,13 @@ public sealed partial class App : IAsyncDisposable
         // first flushes what it captured and hands the file over.
         Log.CloseAndFlush();
 
-        _logObserver = new AnonymousObserver<LogEvent>(Ioc.Default.GetRequiredService<ILogAccessService>().Add);
-
         Log.Logger = new LoggerConfiguration()
             .WriteTo.File(
                 Path.Combine(AppPaths.LogDirectory, "log.txt"),
                 rollingInterval: RollingInterval.Day,
                 formatProvider: CultureInfo.InvariantCulture)
-            .WriteTo.Observers(x => x.Subscribe(_logObserver))
+            .WriteTo.Sink(new ObserverLogEventSink(
+                new AnonymousObserver<LogEvent>(Ioc.Default.GetRequiredService<ILogAccessService>().Add)))
             .CreateLogger();
     }
 
